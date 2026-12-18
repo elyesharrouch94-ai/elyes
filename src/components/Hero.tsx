@@ -30,7 +30,7 @@ export default function Hero() {
           className="font-display font-bold leading-[0.98] tracking-tight text-[clamp(3.2rem,9vw,7rem)] mb-5"
         >
           <span className="block">Elyes</span>
-          <span className="block gradient-text">Harrouch</span>
+          <span className="block">Harrouch</span>
         </h1>
 
         <p

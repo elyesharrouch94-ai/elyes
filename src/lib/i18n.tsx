@@ -295,17 +295,11 @@ const fr: StaticDict = {
 const dictionaries: Record<Lang, StaticDict> = { en, fr };
 
 const workItemsFr: Record<string, Partial<Pick<WorkItem, "title" | "description" | "tags">>> = {
-  "mental-health-platform": {
-    title: "Une plateforme de santé mentale, montée de A à Z",
-    description:
-      "Stratégie produit, direction et lancement d'une plateforme de santé mentale construite de bout en bout — étude de cas complète à venir.",
-    tags: ["Stratégie produit", "Santé mentale (Healthtech)", "Conception de bout en bout"],
-  },
   domy: {
-    title: "Domy — Étude de cas à venir",
+    title: "Construire la voix d'une plateforme de santé mentale, de A à Z",
     description:
-      "Une nouvelle étude de cas visuelle pour Domy est en préparation — images et détails à venir prochainement.",
-    tags: ["Marque"],
+      "Stratégie de contenu, voix de marque et croissance digitale pour Domy, une plateforme française fondée par une psychologue qui oriente chaque patient vers le bon psychologue via un court questionnaire — communications construites de bout en bout, de l'éducation des audiences jusqu'aux messages orientés conversion.",
+    tags: ["Santé mentale (Healthtech)", "Stratégie de contenu", "Marque"],
   },
   heco: {
     title: "Construire une agence marketing & communication",
@@ -314,10 +308,10 @@ const workItemsFr: Record<string, Partial<Pick<WorkItem, "title" | "description"
     tags: ["Stratégie", "Paid Media", "Contenu"],
   },
   skywise: {
-    title: "Faire grandir une communauté aérospatiale mondiale",
+    title: "Communications B2B pour Skywise & Airbus World",
     description:
-      "Croissance et direction artistique de la présence LinkedIn de la plateforme Skywise d'Airbus, production de contenu audiovisuel et gestion d'une équipe média pour le Skywise Symposium.",
-    tags: ["Communauté", "Direction artistique", "Audiovisuel"],
+      "Deux ans en tant que consultant communication sur Skywise et Airbus World : croissance et direction artistique de la présence LinkedIn de Skywise, production de contenu audiovisuel et gestion de l'équipe média du Skywise Symposium — rendre une plateforme aérospatiale B2B hautement technique claire et désirable pour son audience.",
+    tags: ["B2B", "Aérospatial", "Airbus · Capgemini"],
   },
   hecomment: {
     title: "Un podcast vidéo B2B, produit de A à Z",

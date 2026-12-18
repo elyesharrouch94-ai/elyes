@@ -129,11 +129,11 @@ export const workItems: WorkItem[] = [
   {
     id: "skywise",
     category: "corporate",
-    client: "Skywise, Airbus World",
-    title: "Growing a Global Aerospace Community",
+    client: "Skywise · Airbus World · Capgemini",
+    title: "B2B Communications for Airbus's Skywise & Airbus World",
     description:
-      "Grew and art-directed the LinkedIn presence for Airbus's Skywise platform, producing audiovisual content and leading a media team for the Skywise Symposium.",
-    tags: ["Community", "Art Direction", "Audiovisual"],
+      "Two years as communications consultant on Skywise and Airbus World: grew and art-directed Skywise's LinkedIn presence, produced audiovisual content, and led the media team for the Skywise Symposium — making a highly technical, B2B aerospace platform clear and compelling to its audience.",
+    tags: ["B2B", "Aerospace", "Airbus · Capgemini"],
   },
   {
     id: "girasole-energies",
@@ -143,22 +143,28 @@ export const workItems: WorkItem[] = [
     description:
       "End-to-end brand management for a solar energy company: paid ads, print, social media and event coverage, all under one consistent visual identity.",
     tags: ["Branding", "Ads", "Social Media"],
-    gallery: ["/work/girasole-energies-01.jpg"],
+    gallery: [
+      "/work/girasole-energies-01.jpg",
+      "/work/girasole-energies-02.jpg",
+      "/work/girasole-energies-03.jpg",
+      "/work/girasole-energies-04.jpg",
+      "/work/girasole-energies-05.jpg",
+    ],
     video: {
-      src: "/work/girasole-energies.mp4",
-      poster: "/work/girasole-energies-poster.jpg",
-      aspect: "1/1",
+      src: "/work/girasole-energies-ev-truck.mp4",
+      poster: "/work/girasole-energies-ev-truck-poster.jpg",
+      aspect: "9/16",
     },
   },
   {
-    id: "mental-health-platform",
+    id: "domy",
     category: "corporate",
-    client: "Mental Health Platform",
-    title: "A Mental Health Platform, Built End-to-End",
+    client: "Domy",
+    title: "Building the Voice of a Mental Health Platform, End-to-End",
     description:
-      "Product strategy, direction and launch of a mental health platform built from the ground up — full case study coming soon.",
-    tags: ["Product Strategy", "Healthtech", "End-to-End Build"],
-    comingSoon: true,
+      "Content strategy, brand voice and digital growth for Domy, a French platform founded by a psychologist that matches patients with the right psychologist through a short questionnaire — built its communications from the ground up, from audience education to conversion-focused messaging.",
+    tags: ["Healthtech", "Content Strategy", "Brand"],
+    gallery: ["/work/domy-01.jpg", "/work/domy-02.jpg"],
   },
   {
     id: "heco",
@@ -218,16 +224,6 @@ export const workItems: WorkItem[] = [
       "/work/iam-margot-05.jpg",
       "/work/iam-margot-06.jpg",
     ],
-  },
-  {
-    id: "domy",
-    category: "content",
-    client: "Domy",
-    title: "Domy — Case Study Coming Soon",
-    description: "A new visual case study for Domy is in progress — check back soon for images and details.",
-    tags: ["Brand"],
-    gallery: [],
-    comingSoon: true,
   },
   {
     id: "yallah-habibi",
