@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { motion } from "framer-motion";
 import { ScrollImageTunnel } from "@/components/ui/scroll-image-tunnel";
 import WorkVideo from "@/components/WorkVideo";
+import WorkGallery from "@/components/WorkGallery";
 import { workFilterKeys, type WorkCategory } from "@/lib/data";
 import { useI18n } from "@/lib/i18n";
 
@@ -86,6 +87,11 @@ export default function Work() {
                 <span className="text-[0.72rem] uppercase tracking-wide text-text-faint border border-border px-3 py-1.5 rounded-full">
                   {item.client}
                 </span>
+                {item.comingSoon && (
+                  <span className="text-[0.72rem] uppercase tracking-wide text-accent border border-accent/30 px-3 py-1.5 rounded-full">
+                    {t.work.comingSoon}
+                  </span>
+                )}
               </div>
 
               <motion.h3
@@ -122,6 +128,14 @@ export default function Work() {
                   stepHeight="100vh"
                 />
               </div>
+            )}
+
+            {item.gallery && (
+              <WorkGallery
+                images={item.gallery}
+                alt={`${item.client}: ${item.title}`}
+                emptyLabel={t.work.galleryComingSoon}
+              />
             )}
 
             {item.video && (

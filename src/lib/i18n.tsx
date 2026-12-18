@@ -5,9 +5,11 @@ import {
   experiences as dataExperiences,
   skills as dataSkills,
   workItems as dataWorkItems,
+  testimonials as dataTestimonials,
   type Experience,
   type Skill,
   type WorkItem,
+  type Testimonial,
 } from "./data";
 
 export type Lang = "en" | "fr";
@@ -17,15 +19,17 @@ export type StaticDict = {
     about: string;
     work: string;
     services: string;
+    testimonials: string;
     contact: string;
     getInTouch: string;
     openMenu: string;
     closeMenu: string;
     backToTop: string;
   };
-  sectionNav: { home: string; about: string; work: string; services: string; contact: string };
+  sectionNav: { home: string; about: string; work: string; services: string; testimonials: string; contact: string };
   hero: {
     availability: string;
+    tagline: string;
     roles: string[];
     specialistPrefix: string;
     lead: string;
@@ -35,6 +39,8 @@ export type StaticDict = {
     statsBudgets: string;
     statsClients: string;
     trustedBy: string;
+    watchIntro: string;
+    introComingSoon: string;
   };
   about: {
     eyebrow: string;
@@ -53,6 +59,8 @@ export type StaticDict = {
     filterCorporate: string;
     filterContent: string;
     scrollHint: (client: string) => string;
+    comingSoon: string;
+    galleryComingSoon: string;
   };
   services: {
     eyebrow: string;
@@ -64,6 +72,13 @@ export type StaticDict = {
       platforms: string[];
       statLabel: string;
     };
+  };
+  testimonials: {
+    eyebrow: string;
+    heading: string;
+    placeholderQuote: string;
+    placeholderName: string;
+    placeholderRole: string;
   };
   contact: {
     eyebrow: string;
@@ -100,15 +115,24 @@ const en: StaticDict = {
     about: "About",
     work: "Work",
     services: "Services",
+    testimonials: "Testimonials",
     contact: "Contact",
     getInTouch: "Get in touch",
     openMenu: "Open menu",
     closeMenu: "Close menu",
     backToTop: "Back to top",
   },
-  sectionNav: { home: "Home", about: "About", work: "Work", services: "Services", contact: "Contact" },
+  sectionNav: {
+    home: "Home",
+    about: "About",
+    work: "Work",
+    services: "Services",
+    testimonials: "Testimonials",
+    contact: "Contact",
+  },
   hero: {
     availability: "Montréal, QC · Canada & worldwide",
+    tagline: "I make technical things clear — and desirable.",
     roles: [
       "Content, Branding & Digital Growth",
       "Storytelling & Brand Building",
@@ -123,6 +147,8 @@ const en: StaticDict = {
     statsBudgets: "Media budgets managed",
     statsClients: "Clients across industries",
     trustedBy: "Trusted by teams and brands including",
+    watchIntro: "Watch my intro",
+    introComingSoon: "Intro video coming soon",
   },
   about: {
     eyebrow: "01. Profile",
@@ -141,6 +167,8 @@ const en: StaticDict = {
     filterCorporate: "Corporate & Growth",
     filterContent: "Content & Brand",
     scrollHint: (client: string) => `Scroll to see ${client}`,
+    comingSoon: "Coming soon",
+    galleryComingSoon: "Gallery coming soon",
   },
   services: {
     eyebrow: "03. Services",
@@ -154,8 +182,15 @@ const en: StaticDict = {
       statLabel: "Managed across active campaigns",
     },
   },
+  testimonials: {
+    eyebrow: "04. Testimonials",
+    heading: "What clients and colleagues say",
+    placeholderQuote: "Testimonial coming soon.",
+    placeholderName: "Name to come",
+    placeholderRole: "Role · Company",
+  },
   contact: {
-    eyebrow: "04. Contact",
+    eyebrow: "05. Contact",
     headingPre: "Let's build something ",
     headingHighlight: "worth noticing",
     sub: "Working with clients across Canada and worldwide. Open to brand campaigns, content production, and creative collaborations.",
@@ -194,15 +229,24 @@ const fr: StaticDict = {
     about: "Profil",
     work: "Réalisations",
     services: "Services",
+    testimonials: "Témoignages",
     contact: "Contact",
     getInTouch: "Me contacter",
     openMenu: "Ouvrir le menu",
     closeMenu: "Fermer le menu",
     backToTop: "Remonter en haut",
   },
-  sectionNav: { home: "Accueil", about: "Profil", work: "Réalisations", services: "Services", contact: "Contact" },
+  sectionNav: {
+    home: "Accueil",
+    about: "Profil",
+    work: "Réalisations",
+    services: "Services",
+    testimonials: "Témoignages",
+    contact: "Contact",
+  },
   hero: {
     availability: "Montréal, QC · Canada et à l'international",
+    tagline: "Je rends clair et désirable ce qui est technique.",
     roles: [
       "Contenu, marque et croissance digitale",
       "Storytelling et construction de marque",
@@ -217,6 +261,8 @@ const fr: StaticDict = {
     statsBudgets: "Budgets média gérés",
     statsClients: "Clients tous secteurs confondus",
     trustedBy: "Ils m'ont fait confiance, notamment",
+    watchIntro: "Voir ma vidéo de présentation",
+    introComingSoon: "Vidéo de présentation à venir",
   },
   about: {
     eyebrow: "01. Profil",
@@ -235,6 +281,8 @@ const fr: StaticDict = {
     filterCorporate: "Corporate & Croissance",
     filterContent: "Contenu & Marque",
     scrollHint: (client: string) => `Défiler pour découvrir ${client}`,
+    comingSoon: "À venir",
+    galleryComingSoon: "Galerie à venir",
   },
   services: {
     eyebrow: "03. Services",
@@ -248,8 +296,15 @@ const fr: StaticDict = {
       statLabel: "Gérés sur les campagnes actives",
     },
   },
+  testimonials: {
+    eyebrow: "04. Témoignages",
+    heading: "Ce que disent clients et collègues",
+    placeholderQuote: "Témoignage à venir.",
+    placeholderName: "Nom à venir",
+    placeholderRole: "Rôle · Entreprise",
+  },
   contact: {
-    eyebrow: "04. Contact",
+    eyebrow: "05. Contact",
     headingPre: "Construisons quelque chose ",
     headingHighlight: "qui se démarque",
     sub: "Je travaille avec des clients partout au Canada et à l'international. Ouvert aux campagnes de marque, à la production de contenu et aux collaborations créatives.",
@@ -286,6 +341,18 @@ const fr: StaticDict = {
 const dictionaries: Record<Lang, StaticDict> = { en, fr };
 
 const workItemsFr: Record<string, Partial<Pick<WorkItem, "title" | "description" | "tags">>> = {
+  "mental-health-platform": {
+    title: "Une plateforme de santé mentale, montée de A à Z",
+    description:
+      "Stratégie produit, direction et lancement d'une plateforme de santé mentale construite de bout en bout — étude de cas complète à venir.",
+    tags: ["Stratégie produit", "Santé mentale (Healthtech)", "Conception de bout en bout"],
+  },
+  domy: {
+    title: "Domy — Étude de cas à venir",
+    description:
+      "Une nouvelle étude de cas visuelle pour Domy est en préparation — images et détails à venir prochainement.",
+    tags: ["Marque"],
+  },
   heco: {
     title: "Construire une agence marketing & communication",
     description:
@@ -412,8 +479,9 @@ const skillsFr: Record<string, Partial<Pick<Skill, "title" | "description">>> = 
     description: "Analytics, SEO et outils d'automatisation pour une croissance durable.",
   },
   ai: {
-    title: "IA appliquée au marketing",
-    description: "Intégration de l'IA dans les workflows de contenu, de recherche et marketing.",
+    title: "Outils IA pour le contenu et la prospection",
+    description:
+      "Outils de contenu et de prospection assistés par l'IA, avec de l'automatisation qui élimine les tâches manuelles répétitives.",
   },
 };
 
@@ -429,6 +497,7 @@ interface I18nContextValue {
   workItems: WorkItem[];
   experiences: Experience[];
   skills: Skill[];
+  testimonials: Testimonial[];
 }
 
 const I18nContext = createContext<I18nContextValue | null>(null);
@@ -461,6 +530,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
       workItems: localize<WorkItem>(dataWorkItems, lang, workItemsFr),
       experiences: localize<Experience>(dataExperiences, lang, experiencesFr),
       skills: localize<Skill>(dataSkills, lang, skillsFr),
+      testimonials: dataTestimonials,
     }),
     [lang]
   );

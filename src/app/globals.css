@@ -8,10 +8,13 @@
   --text: #f2f3f5;
   --text-dim: #9aa0ac;
   --text-faint: #5c6270;
-  --accent: #ffffff;
-  --accent-2: #c7c7c7;
-  --accent-glow: rgba(255, 255, 255, 0.22);
-  --on-accent: #0a0a0a;
+  /* brand accent: constant across both themes (unlike the monochrome text/bg
+     colors, which flip), so the orange reads as a fixed identity mark rather
+     than an inverting UI color. */
+  --accent: #ff6a3d;
+  --accent-2: #ff9a66;
+  --accent-glow: rgba(255, 106, 61, 0.28);
+  --on-accent: #180a02;
   --elevated: #14151a;
   --scrim: rgba(0, 0, 0, 0.035);
   --name-shadow: 0 2px 24px rgba(0, 0, 0, 0.65), 0 1px 3px rgba(0, 0, 0, 0.5);
@@ -25,10 +28,6 @@
   --text: #14130f;
   --text-dim: #55534c;
   --text-faint: #8a877d;
-  --accent: #0a0a0a;
-  --accent-2: #3d3b36;
-  --accent-glow: rgba(10, 8, 6, 0.16);
-  --on-accent: #ffffff;
   --elevated: #ffffff;
   --scrim: rgba(0, 0, 0, 0.03);
   --name-shadow: 0 2px 24px rgba(255, 255, 255, 0.75), 0 1px 3px rgba(255, 255, 255, 0.6);

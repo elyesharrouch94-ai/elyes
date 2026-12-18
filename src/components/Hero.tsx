@@ -5,6 +5,7 @@ import RoleRotator from "./ui/RoleRotator";
 import Counter from "./ui/Counter";
 import Logos from "./Logos";
 import HeroBackground from "./HeroBackground";
+import IntroVideo from "./IntroVideo";
 import { stats } from "@/lib/data";
 import { useI18n } from "@/lib/i18n";
 
@@ -27,11 +28,18 @@ export default function Hero() {
 
         <h1
           style={{ textShadow: "var(--name-shadow)" }}
-          className="font-display font-bold leading-[0.98] tracking-tight text-[clamp(3.2rem,9vw,7rem)] mb-7"
+          className="font-display font-bold leading-[0.98] tracking-tight text-[clamp(3.2rem,9vw,7rem)] mb-5"
         >
           <span className="block">Elyes</span>
           <span className="block gradient-text">Harrouch</span>
         </h1>
+
+        <p
+          style={{ textShadow: "var(--name-shadow)" }}
+          className="font-display font-semibold text-accent text-[clamp(1.15rem,2.6vw,1.75rem)] mb-6"
+        >
+          {t.hero.tagline}
+        </p>
 
         <div className="relative">
           <div aria-hidden className="hero-text-scrim absolute -inset-x-8 -inset-y-5 -z-10 backdrop-blur-md" />
@@ -59,6 +67,8 @@ export default function Hero() {
           >
             {t.hero.ctaTalk}
           </MagneticLink>
+
+          <IntroVideo />
         </div>
       </div>
 

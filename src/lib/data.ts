@@ -99,7 +99,11 @@ export const skills: Skill[] = [
   { id: "paid-media", title: "Paid Media & Growth", description: "Google Ads, LinkedIn Ads, Meta Ads: budget management and conversion." },
   { id: "content", title: "Content Production", description: "Photo, video, reels and art direction for consumer and B2B audiences." },
   { id: "seo", title: "SEO & Marketing Automation", description: "Analytics, SEO and automation tooling for sustained growth." },
-  { id: "ai", title: "Applied AI for Marketing", description: "Integrating AI into content, research and marketing workflows." },
+  {
+    id: "ai",
+    title: "AI Content & Prospecting Tools",
+    description: "AI-assisted tools for content creation and prospecting, plus automation that removes repetitive manual work.",
+  },
 ];
 
 export const adsStatValue = "80K€+";
@@ -114,19 +118,14 @@ export type WorkItem = {
   description: string;
   tags: string[];
   images?: string[];
+  /** Responsive grid gallery (lazy-loaded), distinct from the pinned-scroll `images` tunnel. */
+  gallery?: string[];
   video?: { src: string; poster: string; aspect?: string };
+  /** Case study not written up yet — renders a lighter "coming soon" treatment instead of images/video. */
+  comingSoon?: boolean;
 };
 
 export const workItems: WorkItem[] = [
-  {
-    id: "heco",
-    category: "corporate",
-    client: "HECO",
-    title: "Building a Marketing & Communications Agency",
-    description:
-      "Founded and ran a boutique agency serving clients across energy, sports, beauty and influencer marketing, owning strategy, paid media, and content production end-to-end.",
-    tags: ["Strategy", "Paid Media", "Content"],
-  },
   {
     id: "skywise",
     category: "corporate",
@@ -135,6 +134,40 @@ export const workItems: WorkItem[] = [
     description:
       "Grew and art-directed the LinkedIn presence for Airbus's Skywise platform, producing audiovisual content and leading a media team for the Skywise Symposium.",
     tags: ["Community", "Art Direction", "Audiovisual"],
+  },
+  {
+    id: "girasole-energies",
+    category: "content",
+    client: "Girasole Energies",
+    title: "Brand & Image Management for Girasole Energies",
+    description:
+      "End-to-end brand management for a solar energy company: paid ads, print, social media and event coverage, all under one consistent visual identity.",
+    tags: ["Branding", "Ads", "Social Media"],
+    gallery: ["/work/girasole-energies-01.jpg"],
+    video: {
+      src: "/work/girasole-energies.mp4",
+      poster: "/work/girasole-energies-poster.jpg",
+      aspect: "1/1",
+    },
+  },
+  {
+    id: "mental-health-platform",
+    category: "corporate",
+    client: "Mental Health Platform",
+    title: "A Mental Health Platform, Built End-to-End",
+    description:
+      "Product strategy, direction and launch of a mental health platform built from the ground up — full case study coming soon.",
+    tags: ["Product Strategy", "Healthtech", "End-to-End Build"],
+    comingSoon: true,
+  },
+  {
+    id: "heco",
+    category: "corporate",
+    client: "HECO",
+    title: "Building a Marketing & Communications Agency",
+    description:
+      "Founded and ran a boutique agency serving clients across energy, sports, beauty and influencer marketing, owning strategy, paid media, and content production end-to-end.",
+    tags: ["Strategy", "Paid Media", "Content"],
   },
   {
     id: "hecomment",
@@ -187,6 +220,16 @@ export const workItems: WorkItem[] = [
     ],
   },
   {
+    id: "domy",
+    category: "content",
+    client: "Domy",
+    title: "Domy — Case Study Coming Soon",
+    description: "A new visual case study for Domy is in progress — check back soon for images and details.",
+    tags: ["Brand"],
+    gallery: [],
+    comingSoon: true,
+  },
+  {
     id: "yallah-habibi",
     category: "content",
     client: "Yallah Habibi",
@@ -228,21 +271,6 @@ export const workItems: WorkItem[] = [
     video: { src: "/work/sadio-doumbia.mp4", poster: "/work/sadio-doumbia-poster.jpg" },
   },
   {
-    id: "girasole-energies",
-    category: "content",
-    client: "Girasole Energies",
-    title: "Brand & Image Management for Girasole Energies",
-    description:
-      "End-to-end brand management for a solar energy company: paid ads, print, social media and event coverage, all under one consistent visual identity.",
-    tags: ["Branding", "Ads", "Social Media"],
-    images: ["/work/girasole-energies-01.jpg"],
-    video: {
-      src: "/work/girasole-energies.mp4",
-      poster: "/work/girasole-energies-poster.jpg",
-      aspect: "1/1",
-    },
-  },
-  {
     id: "hecomment-shorts",
     category: "corporate",
     client: "@hecomment",
@@ -255,6 +283,31 @@ export const workItems: WorkItem[] = [
 ];
 
 export const workFilterKeys: ("all" | WorkCategory)[] = ["all", "corporate", "content"];
+
+export type Testimonial = {
+  id: string;
+  name: string | null;
+  role: string | null;
+  company: string | null;
+  quote: string | null;
+};
+
+// Empty placeholders on purpose — fill in with real name/role/company/quote
+// when testimonials come in. Nothing here is invented.
+export const testimonials: Testimonial[] = [
+  { id: "t1", name: null, role: null, company: null, quote: null },
+  { id: "t2", name: null, role: null, company: null, quote: null },
+  { id: "t3", name: null, role: null, company: null, quote: null },
+];
+
+export type IntroVideo = { src: string | null; poster: string | null; aspect: string };
+
+// Drop the files in /public and set src/poster below once the intro video is ready.
+export const introVideo: IntroVideo = {
+  src: null,
+  poster: null,
+  aspect: "16/9",
+};
 
 export const stats = [
   { target: 8, suffix: "+" },
