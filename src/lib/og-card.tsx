@@ -33,7 +33,7 @@ export function renderOgCard() {
           <span style={{ color: "#c7c7c7" }}>Harrouch</span>
         </div>
         <div style={{ fontSize: 32, color: "#9aa0ac", marginTop: 32 }}>
-          Communications Specialist · Storytelling &amp; Brand Growth
+          Marketing &amp; Communications Specialist · Storytelling &amp; Brand Growth
         </div>
       </div>
     ),

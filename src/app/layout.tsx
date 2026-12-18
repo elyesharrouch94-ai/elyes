@@ -19,8 +19,9 @@ export const metadata: Metadata = {
   description: SITE_DESCRIPTION,
   keywords: [
     "Elyes Harrouch",
-    "communications specialist",
+    "marketing specialist",
     "marketing strategist Montreal",
+    "communications specialist",
     "brand storytelling",
     "content production",
     "paid media manager",
@@ -55,7 +56,7 @@ const personJsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: SITE_NAME,
-  jobTitle: "Communications Specialist",
+  jobTitle: "Marketing & Communications Specialist",
   url: SITE_URL,
   image: `${SITE_URL}/portrait.png`,
   address: {
