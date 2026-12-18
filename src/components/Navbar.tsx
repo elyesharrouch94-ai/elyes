@@ -16,7 +16,6 @@ export default function Navbar() {
     { href: "#about", label: t.nav.about },
     { href: "#work", label: t.nav.work },
     { href: "#services", label: t.nav.services },
-    { href: "#testimonials", label: t.nav.testimonials },
     { href: "#contact", label: t.nav.contact },
   ];
 

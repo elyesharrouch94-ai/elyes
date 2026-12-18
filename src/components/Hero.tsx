@@ -5,7 +5,6 @@ import RoleRotator from "./ui/RoleRotator";
 import Counter from "./ui/Counter";
 import Logos from "./Logos";
 import HeroBackground from "./HeroBackground";
-import IntroVideo from "./IntroVideo";
 import { stats } from "@/lib/data";
 import { useI18n } from "@/lib/i18n";
 
@@ -67,8 +66,6 @@ export default function Hero() {
           >
             {t.hero.ctaTalk}
           </MagneticLink>
-
-          <IntroVideo />
         </div>
       </div>
 

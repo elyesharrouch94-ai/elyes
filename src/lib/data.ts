@@ -284,31 +284,6 @@ export const workItems: WorkItem[] = [
 
 export const workFilterKeys: ("all" | WorkCategory)[] = ["all", "corporate", "content"];
 
-export type Testimonial = {
-  id: string;
-  name: string | null;
-  role: string | null;
-  company: string | null;
-  quote: string | null;
-};
-
-// Empty placeholders on purpose — fill in with real name/role/company/quote
-// when testimonials come in. Nothing here is invented.
-export const testimonials: Testimonial[] = [
-  { id: "t1", name: null, role: null, company: null, quote: null },
-  { id: "t2", name: null, role: null, company: null, quote: null },
-  { id: "t3", name: null, role: null, company: null, quote: null },
-];
-
-export type IntroVideo = { src: string | null; poster: string | null; aspect: string };
-
-// Drop the files in /public and set src/poster below once the intro video is ready.
-export const introVideo: IntroVideo = {
-  src: null,
-  poster: null,
-  aspect: "16/9",
-};
-
 export const stats = [
   { target: 8, suffix: "+" },
   { target: 80, suffix: "K€+" },

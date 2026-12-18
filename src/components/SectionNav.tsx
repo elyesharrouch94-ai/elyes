@@ -10,7 +10,6 @@ export default function SectionNav() {
     { id: "about", label: t.sectionNav.about },
     { id: "work", label: t.sectionNav.work },
     { id: "services", label: t.sectionNav.services },
-    { id: "testimonials", label: t.sectionNav.testimonials },
     { id: "contact", label: t.sectionNav.contact },
   ];
   const [active, setActive] = useState("home");
